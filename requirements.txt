@@ -1,0 +1,6 @@
+numpy
+matplotlib
+pytest
+jupyterlab
+scikit-learn
+networkx
